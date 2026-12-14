@@ -1,61 +1,50 @@
-## 👋 Hello, I'm Adriel, a passionate web programmer with a curiosity for machine learning and cyber security.
+# Adriel Domingues de Souza Andrade
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Adriel007&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Adriel007&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
+AI engineer and independent researcher working on running large language models efficiently on CPUs and edge devices. Currently AI Researcher at Data Overseas. Based in Baixada Santista, Brazil.
 
-###
+## What I work on
 
-<div align="center">
-  <h2>Profile Views:</h2>
-  <img src="https://profile-counter.glitch.me/Adriel007/count.svg?"  />
-</div>
+- **Efficient LLM inference:** post-training quantization and CPU inference (llama.cpp kernels, 2-bit formats).
+- **RAG and agents:** retrieval pipelines, knowledge graphs, multi-agent orchestration and tool integration (MCP).
+- **Applied research:** open-source code and preprints, with the limits of each result stated next to the numbers.
 
-###
+## Highlights
 
-<img src="https://raw.githubusercontent.com/Adriel007/Adriel007/output/snake.svg" alt="Snake animation" />
+- **SASORI** - open-source post-training quantization for CPUs. A 27B-parameter model went from 54 GB to about 7 GB (87% smaller), keeping 98.6% of the original GSM8K score (one run, measured with a GPU emulation of the format).
+- **Qwen4-35B-A3B in 2 bits** - about 12 tokens per second on an Intel i5 laptop with 15 GB of RAM and no GPU (compact version, about 8 GB of RAM in use). The standard Q4_K file does not load on that machine. Perplexity is worse than the baselines and it needs an x86 CPU with AVX2.
+- **Luscent (Dec 2025 - Nov 2026)** - AI engineer and back-end developer: ML pipelines, RAG systems and LLM integrations with Neo4j, FAISS and PostgreSQL for a platform serving European private banks.
+- **8 preprints on Zenodo** (not peer reviewed) on LLM quantization, interpretability and Edge AI.
+- **Open source** - merged contributions to Yandex projects (Odyssey and ClickHouse Tools).
 
-###
+## Projects
 
-**Languages:**
-  - Portuguese: 🇧🇷 Native
-  - English: 🇺🇸 Intermediate
-  - Spanish: 🇪🇸 Basic
-  - Russian: 🇷🇺 Basic
+| Project | What it is |
+|---|---|
+| [sasori](https://github.com/Adriel007/sasori) | 2-bit post-training quantization for CPU inference |
+| [matrioska](https://github.com/Adriel007/matrioska) | Multi-agent LLM orchestrator for code generation (Python, Docker) |
+| [cognito](https://github.com/Adriel007/cognito) | KV cache management for long-context LLMs |
+| [AirQuant](https://github.com/Adriel007/AirQuant) | Running 70B-parameter models on a single T4 GPU |
 
-**Academic Formation:**
-  - Currently pursuing a Bachelor's degree in Information Systems at Faculdade Fatef (2023 - 2027).
-  - Studying towards a Data Science Technologist degree at FATEC (2023 - 2026).
-  - Completed a Technical Education in IT at FORTEC School and College (2020 - 2022).
+## Stack
 
-**About Me:**
-  - 🚀 I thrive on learning and continually challenging myself to grow.
-  - 🌟 My personal project, "Fardo," made waves at the EXPOTEC technology fair in 2022, contributing to the event's success.
-  - 🎓 With 85 certificates, including 44 in web development, I am well-equipped to tackle technology's ever-evolving landscape.
-  - 💻 I enjoy working with technologies such as JavaScript, HTML5, CSS3, PHP, Node.js, Git, MySQL, and more to bring my personal projects to life.
+- **AI and LLM:** Python, PyTorch, Hugging Face, llama.cpp, RAG, agents, MCP
+- **Data:** SQL, PostgreSQL, Neo4j, FAISS
+- **Back end and tools:** Node.js, FastAPI, PHP, Docker, Git
 
-[Explore My Portfolio](https://adriel007.github.io/portfolio/)
+## Education
 
-<div style="display: inline_block"><br>
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kaggle/kaggle-original.svg">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/moodle/moodle-original.svg">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/chrome/chrome-original.svg">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/yii/yii-original.svg">
-</div>
+- MBA in Artificial Intelligence, PUC Minas (in progress)
+- Data Science technologist degree, Fatec Baixada Santista Rubens Lara (2026)
+- Bachelor's degree in Information Systems, Fatef (in progress)
 
-  ##
- 
-<div> 
-  <a href="https://instagram.com/fardoia" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:adrielsouzaandrade8@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/adriel-domingues-de-souza-andrade/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-</div>
+## Earlier work
+
+- Built Fardo, a voice assistant, in technical school (featured at EXPOTEC 2022).
+- Author of a chapter in the Ciência em Debate collection (Markov chains for text generation).
+
+## Links
+
+- Hugging Face: [huggingface.co/FardoX](https://huggingface.co/FardoX)
+- LinkedIn: [adriel-domingues-de-souza-andrade](https://www.linkedin.com/in/adriel-domingues-de-souza-andrade/)
+- Lattes: [6544247512849142](https://lattes.cnpq.br/6544247512849142)
+- Email: adrielsouzaandrade8@gmail.com
